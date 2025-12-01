@@ -18,6 +18,10 @@ target/
 target/
 .idea/
 .vscode/
+key.txt
+*.pem
+*.key
+~/.ssh/
 .classpath
 .project
 .settings/
